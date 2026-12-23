@@ -1,4 +1,4 @@
-# Sprint-1.md
+# Sprint-1
 
 **Projecto:** Caderneta Digital do Coordenador de Turno; 
 
@@ -68,10 +68,10 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 | 2 | Redigir `processo.md` | Docs | Daniel Filipe | 2 | Feito |
 | 3 | Levantar actores, perfis e requisitos iniciais | Docs | Jurelmo Botelho | 2 | Feito |
 | 4 | Diagrama de casos de uso (versão inicial) | Docs | Keny Marques  | 2 | A fazer |
-| 5 | Protótipo da interface (ecrãs de login, turmas, ocorrências) | Design | Anselmo Ngola | 3 | Em revisão |
-| 6 | Autenticação por palavra-passe com acesso por perfil | Feature | Keny Marques | 3 | A fazer |
+| 5 | Protótipo da interface (ecrãs de login, turmas, ocorrências) | Design | Anselmo Ngola | 3 | Feito |
+| 6 | Autenticação por palavra-passe com acesso por perfil | Feature | Keny Marques | 3 | Feito |
 | 7 | Configurar GitHub Projects e vistas (Lista do produto, Sprint actual) | Chore | Daniel Filipe | 1 | Feito |
-| 8 | README com documentação técnica inicial | Docs | Jurelmo Botelho | 1 | A fazer |
+| 8 | README com documentação técnica inicial | Docs | Jurelmo Botelho | 1 | Feito |
 
 **Total de pontos estimados:** 15 pontos (1 + 2 + 2 + 2 + 3 + 3 + 1 + 1)
 **Capacidade da Sprint:** 28 horas (8 + 8 + 6 + 6)
