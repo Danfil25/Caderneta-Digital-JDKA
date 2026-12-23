@@ -1,3 +1,4 @@
+
 import { createRouter, createWebHashHistory } from 'vue-router'
 
 const routes = [
@@ -16,4 +17,48 @@ const routes = [
   { path: '/utilizadores', component: () => import('./views/UtilizadoresView.vue'), meta: { titulo: 'Utilizadores e permissões', perfil: 'Administrador' } },
 ]
 
-export default createRouter({ history: createWebHashHistory(), routes, scrollBehavior: () => ({ top: 0 }) })
+const router = createRouter({
+  history: createWebHashHistory(),
+  routes,
+  scrollBehavior: () => ({ top: 0 })
+})
+
+// Protecção das páginas
+router.beforeEach((to) => {
+  const token = sessionStorage.getItem('token')
+  const utilizadorGuardado = sessionStorage.getItem('utilizador')
+
+  // Verificar se existe uma sessão
+  if (to.path !== '/' && (!token || !utilizadorGuardado)) {
+    return '/'
+  }
+
+  // Ler os dados do utilizador
+  let utilizador = null
+
+  if (utilizadorGuardado) {
+    try {
+      utilizador = JSON.parse(utilizadorGuardado)
+    } catch {
+      sessionStorage.removeItem('token')
+      sessionStorage.removeItem('utilizador')
+      return '/'
+    }
+  }
+
+  // Impedir acesso a páginas de outro perfil
+ // Encaminhar o utilizador para a página do seu perfil
+if (to.meta.perfil && to.meta.perfil !== utilizador?.perfil) {
+
+  const paginasPorPerfil = {
+    Coordenador: '/painel',
+    Director: '/relatorios',
+    Administrador: '/utilizadores'
+  }
+
+  return paginasPorPerfil[utilizador?.perfil] || '/'
+}
+  return true
+})
+
+export default router
