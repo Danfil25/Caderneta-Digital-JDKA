@@ -1,0 +1,129 @@
+# Sprint-1.md
+
+**Projecto:** Caderneta Digital do Coordenador de Turno; 
+
+**Equipa:** 
+- Anselmo Ngola
+- Daniel Filipe
+- Jurelmo Botelho
+- Keny Marques
+
+**Repositório:** https://github.com/Danfil25/Caderneta-Digital-JDKA/tree/main
+
+**Quadro Kanban:** https://github.com/users/Danfil25/projects/1/views/1
+
+---
+
+## 1. Identificação da Sprint
+
+| Campo | Valor |
+|---|---|
+| Sprint | Sprint 1 |
+| Duração simulada | Semanas 1 e 2 |
+| Duração real | 4 dias (20, 21, 22 e 23 de Dezembro de 2026) |
+| Objectivo da Sprint | Preparar a base do projecto e entregar o primeiro incremento funcional: repositório estruturado, requisitos iniciais, protótipo da interface e autenticação por palavra-passe com acesso por perfil. |
+| Definição de Pronto (DoD) | Código integrado na branch `develop`; aplicação executa localmente; testes manuais registados; revisão de código feita por pelo menos um colega; issue movida para "Done" no quadro Kanban; etiqueta Git `sprint-1` no último commit. |
+
+
+---
+
+## 2. Planeamento da Sprint
+
+**Data:** 19 de Dezembro de 2026
+
+**Participantes:** 
+- Anselmo Ngola
+- Daniel Filipe
+- Jurelmo Botelho
+- Keny Marques
+
+**Duração da reunião:** [ex.: 30 min]
+**Via:** Google Meet 
+
+### Objectivo da Sprint
+Preparar a base do projecto e entregar o primeiro incremento funcional: repositório estruturado, requisitos iniciais, protótipo da interface e autenticação por palavra-passe com acesso por perfil.
+
+### Decisões tomadas no planeamento
+1. **Linguagem, framework e armazenamento:** Vue e Node.js, armazenamento dos dados via file Json
+2. **Perfis de utilizador identificados a partir dos pedidos e cenários:** Coordenador de turno, Director, Admin do sistema.
+3. **Adaptação dos eventos Scrum:** reunião diária; planeamento curto; revisão e retrospectiva na mesma sessão, com propósitos separados.
+4. **Ferramentas adicionais:** Figma para protótipo, Vitest para testes, Plataformas para reunião online (Google Meet, Whatsapp)
+5. **Estratégia de ramos:** `main` - para código principal; ramos por issue (`feat/…`, `docs/…`, `fix/…`); Pull Requests obrigatórios com pelo menos 1 revisão.
+### Capacidade da Sprint
+
+| Membro | Disponibilidade estimada (horas) | Observações |
+|---|---|---|
+| Daniel Filipe | 8 | 2h/dia (configuração inicial, docs e quadro) |
+| Keny Marques | 8 | 2h/dia (requisitos e autenticação) |
+| Jurelmo Botelho | 6 | 1h30/dia (diagrama de casos de uso e README) |
+| Anselmo Ngola | 6 | 1h30/dia (protótipo da interface) |
+
+---
+
+## 3. Issues seleccionadas para a Sprint
+
+| # | Título | Tipo | Responsável | Estimativa | Estado inicial |
+|---|---|---|---|---|---|
+| 1 | Criar repositório GitHub e estrutura de pastas | Chore | Daniel Filipe | 1 | Feito |
+| 2 | Redigir `processo.md` | Docs | Daniel Filipe | 2 | Feito |
+| 3 | Levantar actores, perfis e requisitos iniciais | Docs | Jurelmo Botelho | 2 | Feito |
+| 4 | Diagrama de casos de uso (versão inicial) | Docs | Keny Marques  | 2 | A fazer |
+| 5 | Protótipo da interface (ecrãs de login, turmas, ocorrências) | Design | Anselmo Ngola | 3 | Em revisão |
+| 6 | Autenticação por palavra-passe com acesso por perfil | Feature | Keny Marques | 3 | A fazer |
+| 7 | Configurar GitHub Projects e vistas (Lista do produto, Sprint actual) | Chore | Daniel Filipe | 1 | Feito |
+| 8 | README com documentação técnica inicial | Docs | Jurelmo Botelho | 1 | A fazer |
+
+**Total de pontos estimados:** 15 pontos (1 + 2 + 2 + 2 + 3 + 3 + 1 + 1)
+**Capacidade da Sprint:** 28 horas (8 + 8 + 6 + 6)
+
+---
+
+## 4. Registos diários (Daily Scrum)
+
+
+### Dia 1 — 20 de Dezembro de 2026 (Semana simulada 1)
+
+**Objectivo do dia:** Arranque do repositório, planeamento concluído, primeiras issues criadas.
+
+- **[Membro 1]:** 
+- **[Membro 2]:** 
+- **Jurelmo Botelho:** Li o Scrum Guide 2020 e o Kanban Guide. Vou apoiar o levantamento de actores e perfis. Impedimento: Entendimento da matéria de requisitos e diagrama UML .
+- **[Membro 4]:** 
+
+---
+
+### Dia 2 — 21 de Dezembro de 2026 (Semana simulada 1)
+
+**Objectivo do dia:** `processo.md` em progresso; requisitos iniciais esboçados.
+
+- **[Membro 1]:** 
+- **[Membro 2]:** 
+- **Jurelmo Botelho:** Estudei sobre levantamento de Requisitos e Diagrama UML. Fiz um documento com estes requisitos. Dúvida: confirmar se esse documento deve estar no github
+- **[Membro 4]:** 
+
+---
+
+### Dia 3 — 22 de Dezembro de 2026 (Semana simulada 2)
+
+**Objectivo do dia:** Casos de uso iniciais e autenticação em desenvolvimento.
+
+- **[Membro 1]:**
+- **[Membro 2]:** 
+- **Jurelmo Botelho:** Terminei e Revisei os requisitos.
+- **[Membro 4]:** 
+
+---
+
+### Dia 4 — 23 de Dezembro de 2026 (Semana simulada 2)
+
+**Objectivo do dia:** Fechar a Sprint com incremento funcional e revisão.
+
+- **[Membro 1]:** 
+- **[Membro 2]:**
+- **Jurelmo Botelho:** Comecei a redigir o documento da Sprint-1. Revisei os trabalhos em progresso da Sprint 1 e Redigi o doc README.
+- **[Membro 4]:** 
+
+**PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177 e https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=353961875
+**Issues movidas no quadro:** #0 → Em revisão; #1 → Em revisão;
+
+---
