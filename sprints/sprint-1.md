@@ -86,7 +86,7 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 **Objectivo do dia:** Arranque do repositório, planeamento concluído, primeiras issues criadas.
 
 - **[Membro 1]:** 
-- **[Membro 2]:** 
+- **Daniel Filipe:** Li o Scrum Guide 2020 e o Kanban Guide. Criei a estrutura básica das pastas no repositório. Faltou a configuração do Kanban no gitHub projects: Impedimento: Entendimento da funcionalidade do gitHub projects. 
 - **Jurelmo Botelho:** Li o Scrum Guide 2020 e o Kanban Guide. Vou apoiar o levantamento de actores e perfis. Impedimento: Entendimento da matéria de requisitos e diagrama UML .
 - **[Membro 4]:** 
 
@@ -97,7 +97,7 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 **Objectivo do dia:** `processo.md` em progresso; requisitos iniciais esboçados.
 
 - **[Membro 1]:** 
-- **[Membro 2]:** 
+- **Daniel Filipe:** Li a documentação do gitHub projects. Criei o quadro Kanban e as outras views.
 - **Jurelmo Botelho:** Estudei sobre levantamento de Requisitos e Diagrama UML. Fiz um documento com estes requisitos. Dúvida: confirmar se esse documento deve estar no github
 - **[Membro 4]:** 
 
@@ -108,7 +108,7 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 **Objectivo do dia:** Casos de uso iniciais e autenticação em desenvolvimento.
 
 - **[Membro 1]:**
-- **[Membro 2]:** 
+- **Daniel Filipe:** Adicionei as principais issues (MVP) ao quadro do Kanban e adicionei os colaboradores.
 - **Jurelmo Botelho:** Terminei e Revisei os requisitos.
 - **[Membro 4]:** 
 
@@ -119,7 +119,7 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 **Objectivo do dia:** Fechar a Sprint com incremento funcional e revisão.
 
 - **[Membro 1]:** 
-- **[Membro 2]:**
+- **Daniel Filipe:** Revisei as permissões dos membros quanto ao quadro no gitHub projects.
 - **Jurelmo Botelho:** Comecei a redigir o documento da Sprint-1. Revisei os trabalhos em progresso da Sprint 1 e Redigi o doc README.
 - **[Membro 4]:** 
 
