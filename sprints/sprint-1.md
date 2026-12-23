@@ -1,4 +1,4 @@
-# Sprint-1.md
+# Sprint-1
 
 **Projecto:** Caderneta Digital do Coordenador de Turno; 
 
