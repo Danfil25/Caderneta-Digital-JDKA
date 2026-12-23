@@ -85,8 +85,11 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 
 **Objectivo do dia:** Arranque do repositório, planeamento concluído, primeiras issues criadas.
 
-- **[Membro 1]:** 
+
+- **Anselmo Ngola:**  Iniciei o estudo das tecnologias Vue.js e Node.js, procurando compreender as suas funcionalidades e a sua aplicação no desenvolvimento da Caderneta Digital. Analisei a estrutura necessária para a implementação da interface do utilizador.
+
 - **Daniel Filipe:** Li o Scrum Guide 2020 e o Kanban Guide. Criei a estrutura básica das pastas no repositório. Faltou a configuração do Kanban no gitHub projects: Impedimento: Entendimento da funcionalidade do gitHub projects. 
+
 - **Jurelmo Botelho:** Li o Scrum Guide 2020 e o Kanban Guide. Vou apoiar o levantamento de actores e perfis. Impedimento: Entendimento da matéria de requisitos e diagrama UML .
 - **Keny Marques:** Iniciei o estudo dos conceitos de autenticação e controlo de acesso por perfil. Procurei compreender os requisitos necessários para implementar o sistema de login e preparar a implementação.
 
@@ -96,10 +99,15 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 
 **Objectivo do dia:** `processo.md` em progresso; requisitos iniciais esboçados.
 
-- **[Membro 1]:** 
+
+- **Anselmo Ngola:** Dei continuidade ao estudo do Vue.js e comecei a desenvolver as primeiras telas da aplicação, definindo a organização visual dos elementos e a estrutura dos componentes da interface.
+
 - **Daniel Filipe:** Li a documentação do gitHub projects. Criei o quadro Kanban e as outras views.
+
 - **Jurelmo Botelho:** Estudei sobre levantamento de Requisitos e Diagrama UML. Fiz um documento com estes requisitos. Dúvida: confirmar se esse documento deve estar no github.
+
 - **Keny Marques:** Continuei a estudar os mecanismos de autenticação em aplicações web, com foco na utilização de palavras-passe, validação de utilizadores e controlo de permissões. 
+
 
 
 ---
@@ -108,9 +116,13 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 
 **Objectivo do dia:** Casos de uso iniciais e autenticação em desenvolvimento.
 
-- **[Membro 1]:**
+
+- **Anselmo Ngola:** Continuei o desenvolvimento do Front-end, implementando as diferentes telas da aplicação e trabalhando na integração entre elas, incluindo os elementos de navegação e interação.
+
 - **Daniel Filipe:** Adicionei as principais issues (MVP) ao quadro do Kanban e adicionei os colaboradores.
+
 - **Jurelmo Botelho:** Terminei e Revisei os requisitos.
+
 - **Keny Marques:** Dei continuidade à preparação técnica da implementação, estudando a integração entre Vue.js e Node.js, a utilização de tokens JWT e a organização das rotas de autenticação.
 
 ---
@@ -119,9 +131,13 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 
 **Objectivo do dia:** Fechar a Sprint com incremento funcional e revisão.
 
-- **[Membro 1]:** 
+
+- **Anselmo Ngola:** Finalizei e aperfeiçoei a implementação das telas do Front-end, estabelecendo a navegação entre as diferentes secções e tornando os elementos interativos, como botões e outros controlos da interface. Realizei ajustes visuais e funcionais no layout da aplicação.
+
 - **Daniel Filipe:** Revisei as permissões dos membros quanto ao quadro no gitHub projects.
+
 - **Jurelmo Botelho:** Comecei a redigir o documento da Sprint-1. Revisei os trabalhos em progresso da Sprint 1 e Redigi o doc README.
+
 - **Keny Marques:** Implementei o sistema de autenticação com palavras-passe protegidas por hash e tokens JWT, integrei a autenticação no backend, implementei a protecção das rotas e a identificação dos perfis de utilizador. Desenvolvi também a listagem e o cadastro de utilizadores para o Administrador
 
 **PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177 e https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=353961875
