@@ -144,3 +144,81 @@ Preparar a base do projecto e entregar o primeiro incremento funcional: reposit�
 **Issues movidas no quadro:** #0 → Em revisão; #1 → Em revisão;
 
 ---
+
+
+
+## 5. Revisão da Sprint
+
+**Data:** 23 de Dezembro de 2026
+
+**Participantes:** 
+- Anselmo Ngola
+- Daniel Filipe
+- Jurelmo Botelho
+- Keny Marques
+
+
+Tivemos uma reunião entre os elementos do Team para por meio de uma apresentação vermos o quê foi feito desde o início até o final da Sprint. 
+
+### O que foi demonstrado
+1. Aplicação a executar localmente com ecrã de login.
+2. Autenticação por palavra-passe com 3 perfis (Coordenador, Admin, Director) e redireccionamento conforme o perfil.
+3. Protótipo da interface: ecrãs de turmas, alunos e ocorrências.
+
+### Incremento entregue
+- Issues concluídas: #0, #1.
+---
+
+## 6. Retrospectiva da Sprint
+
+**Data:** 23 de Dezembro de 2026
+**Formato:** Start / Stop / Continue
+
+### O que correu bem (Continue)
+- Planeamento curto e objectivo claro; PRs pequenos e revistos no próprio dia
+- `processo.md` criado cedo, servindo de acordo de trabalho.
+
+### O que correu mal (Stop)
+- Dúvidas sobre actores/perfis bloquearam parte da análise; faltou confirmar cedo com o docente
+- Dúvidas sobre uso das ferraments github (na parte de quadros kanbam e issues)
+- Dificuldade no entendimento do próprio enunciado - o que nos fez atrasar
+- Estimativas iniciais subestimaram o esforço da autenticação.
+
+### O que melhorar na Sprint 2 (Start)
+- Registar dúvidas no WhatsApp no primeiro dia da sprint, com captura e contexto.
+- Dividir PRs maiores em PRs mais pequenos para revisão mais rápida.
+- Confirmar perfis de utilizador antes de iniciar o desenvolvimento.
+
+---
+
+## 7. Revisão de código realizada por cada membro
+
+| Revisor | PR revisto | Autor do PR | Comentários / decisão | Data |
+|---|---|---|---|---|
+| Jurelmo Botelho | PR da Autenticação| Jurelmo Botelho | Login meio seco, é preciso mostrar sms de erros mais bem preparadas e exigir senhas fortes | 23/12/2026|
+| Jurelmo Botelho | PR do Desenho das Telas Iniciais | Jurelmo Botelho| "Falta lib de notificação, e as telas estão muito brancas." — Correção agendada para próximas Sprints | 23/12/2026 |
+
+---
+
+## 8. Medidas de fluxo do Kanban
+
+| Medida | Valor | Como foi calculado |
+|---|---|---|
+| **WIP** | 3 | issues no estado "In progress" num mesmo dia |
+| **Throughput** | 2 | número de issues concluídas durante a Sprint |
+
+
+### O que a equipa pretende melhorar na Sprint 2
+1. Reduzir a Work Item Age máxima para 2 dias, revendo PRs no próprio dia.
+2. Aumentar o Throughput de código em relação a documentação.
+
+---
+
+## 9. Uso de inteligência artificial nesta Sprint
+
+| Ferramenta | Finalidade | Parte do trabalho | Verificação nas fontes oficiais |
+|---|---|---|---|
+| ChatGPT | Corrigir erros nas regras de autenticação | Autenticação Por perfis  | Confirmado nos docs de JWT, Node.js + Express |
+| Claude | Auxiliar no desenho do site e no uso dos componentes vue | Desenho do Layout | Confirmado na documentação do vue -https://vuejs.org/  |
+
+
