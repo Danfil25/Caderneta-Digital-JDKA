@@ -3,6 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import authRoutes from './routes/auth.js';
 import utilizadoresRoutes from './routes/utilizadores.js';
+import estruturaRoutes from './routes/estrutura.js';
 
 if (!process.env.JWT_SECRET) {
     throw new Error('JWT_SECRET não definida. Verifique o ficheiro .env.');
@@ -16,6 +17,7 @@ app.use(express.json());
 
 app.use('/api/auth', authRoutes);
 app.use('/api/utilizadores', utilizadoresRoutes);
+app.use('/api/estrutura', estruturaRoutes);
 
 app.get('/', (req, res) => {
     res.json({
