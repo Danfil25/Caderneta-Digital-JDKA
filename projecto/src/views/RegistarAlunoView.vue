@@ -1,9 +1,43 @@
 <script setup>
-import { ref } from 'vue'
+import { onMounted, ref } from 'vue'
+import { pedir } from '../api'
+
 const mensagem = ref('')
+const erro = ref('')
+const aGuardar = ref(false)
+const turmas = ref([])
 const mostrarEncarregado = ref(false)
-function guardar(e) {
-  mensagem.value = 'Formulário validado. Os dados ainda não são guardados.'
+const avisoEncarregado = ref('')
+
+const vazio = () => ({ identificador: '', nome: '', dataNascimento: '', turmaId: '' })
+const aluno = ref(vazio())
+
+onMounted(async () => {
+  try {
+    turmas.value = (await pedir('/estrutura')).turmas
+  } catch (e) {
+    erro.value = e.message
+  }
+})
+
+async function guardar() {
+  mensagem.value = ''
+  erro.value = ''
+  aGuardar.value = true
+
+  try {
+    const dados = await pedir('/alunos', { method: 'POST', body: JSON.stringify(aluno.value) })
+    mensagem.value = dados.mensagem
+    aluno.value = vazio()
+  } catch (e) {
+    erro.value = e.message
+  } finally {
+    aGuardar.value = false
+  }
+}
+
+function guardarEncarregado(e) {
+  avisoEncarregado.value = 'Formulário validado. Os dados do encarregado ainda não são guardados.'
   e.target.reset()
 }
 </script>
@@ -14,31 +48,32 @@ function guardar(e) {
 <h1>Registar aluno</h1>
 </header>
 <p v-if="mensagem" class="aviso" role="status">{{ mensagem }}</p>
+<p v-if="erro" class="erro" role="alert">{{ erro }}</p>
 <section class="cartao">
 <h2>Dados do aluno</h2>
 <form class="grelha" @submit.prevent="guardar">
 <div class="campo">
 <label for="c5">Identificador *</label>
-<input id="c5" type="text" placeholder="AL-0000" required>
+<input id="c5" v-model="aluno.identificador" type="text" placeholder="20244111" required>
 </div>
 <div class="campo">
 <label for="c6">Nome completo *</label>
-<input id="c6" type="text" placeholder="" required>
+<input id="c6" v-model="aluno.nome" type="text" placeholder="" required>
 </div>
 <div class="campo">
 <label for="c7">Data de nascimento *</label>
-<input id="c7" type="date" placeholder="" required>
+<input id="c7" v-model="aluno.dataNascimento" type="date" placeholder="" required>
 </div>
 <div class="campo">
 <label for="c8">Turma *</label>
-<select id="c8" required>
+<select id="c8" v-model="aluno.turmaId" required>
 <option value="">Seleccionar</option>
-<option>INF4</option>
-<option>CONT2</option>
+<option v-for="t in turmas" :key="t.id" :value="t.id">{{ t.designacao }}</option>
 </select>
+<p v-if="!turmas.length">Sem turmas disponíveis. <RouterLink to="/estrutura">Registar turma</RouterLink></p>
 </div>
 <div class="largo">
-<button type="submit">Guardar aluno</button>
+<button type="submit" :disabled="aGuardar">Guardar aluno</button>
 </div>
 </form>
 </section>
@@ -48,7 +83,8 @@ function guardar(e) {
 
 <section v-show="mostrarEncarregado" class="cartao" style="margin-top: 20px">
   <h2>Encarregado de educação</h2>
-  <form class="grelha" @submit.prevent="guardar">
+  <p v-if="avisoEncarregado" class="aviso" role="status">{{ avisoEncarregado }}</p>
+  <form class="grelha" @submit.prevent="guardarEncarregado">
     <div class="campo">
       <label for="enc-nome">Nome completo *</label>
       <input id="enc-nome" required>

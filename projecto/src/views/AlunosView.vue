@@ -1,16 +1,24 @@
 <script setup>
-import { computed, ref } from 'vue'
-const alunos = [
-  { id: '20244111', nome: 'Anselmo Ngola', turma: 'INF4' },
-  { id: '20244112', nome: 'Daniel Filipe', turma: 'INF4' },
-  { id: '20244113', nome: 'Jurelmo Botelho', turma: 'INF4' },
-  { id: '20244114', nome: 'Kenny Marques', turma: 'CONT2' },
-  
-]
+import { computed, onMounted, ref } from 'vue'
+import { pedir } from '../api'
+const alunos = ref([])
+const erro = ref('')
+const carregando = ref(true)
+
+onMounted(async () => {
+  try {
+    alunos.value = await pedir('/alunos')
+  } catch (e) {
+    erro.value = e.message
+  } finally {
+    carregando.value = false
+  }
+})
+
 const pesquisa = ref('')
 const filtrados = computed(() => {
   const t = pesquisa.value.trim().toLowerCase()
-  return alunos.filter(a => (a.nome + ' ' + a.id).toLowerCase().includes(t))
+  return alunos.value.filter(a => (a.nome + ' ' + a.identificador).toLowerCase().includes(t))
 })
 </script>
 
@@ -20,6 +28,7 @@ const filtrados = computed(() => {
 <h1>Alunos</h1>
 <RouterLink class="botao" to="/registar-aluno">Registar aluno</RouterLink>
 </header>
+<p v-if="erro" role="alert">{{ erro }}</p>
 <div class="campo">
 <label for="q">Pesquisar por nome ou identificador</label>
 <input id="q" type="search" v-model="pesquisa" placeholder="Escreva o nome ou o número">
@@ -37,16 +46,16 @@ const filtrados = computed(() => {
 </tr>
 </thead>
 <tbody>
-<tr v-for="a in filtrados" :key="a.id">
-<td>{{ a.id }}</td>
+<tr v-for="a in filtrados" :key="a.identificador">
+<td>{{ a.identificador }}</td>
 <td>{{ a.nome }}</td>
-<td>{{ a.turma }}</td>
+<td>{{ a.turma?.designacao || 'Sem turma' }}</td>
 <td>
-<RouterLink to="/perfil-aluno">Ver perfil</RouterLink>
+<RouterLink :to="'/perfil-aluno/' + a.identificador">Ver perfil</RouterLink>
 </td>
 </tr>
 <tr v-if="!filtrados.length">
-<td colspan="4">Nenhum aluno encontrado.</td>
+<td colspan="4">{{ carregando ? 'A carregar…' : 'Nenhum aluno encontrado.' }}</td>
 </tr>
 </tbody>
 </table>

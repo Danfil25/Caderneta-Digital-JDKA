@@ -55,3 +55,4 @@ th{background:var(--fundo)}
  .entrada .cartao{padding:24px}
 }
 .aviso{background:#e6f4ea;padding:12px;border-radius:6px}
+.erro{background:#fdecea;color:#b3261e;padding:12px;border-radius:6px}

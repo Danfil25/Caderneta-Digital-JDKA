@@ -202,6 +202,18 @@ router.delete('/:tipo/:id', (req, res) => {
             }
         }
 
+        if (tipo === 'turmas') {
+            const alunos = JSON.parse(
+                fs.readFileSync(path.join(__dirname, '../data/alunos.json'), 'utf8')
+            );
+
+            if (alunos.some(aluno => aluno.turmaId === id)) {
+                return res.status(409).json({
+                    mensagem: 'Não é possível eliminar: existem alunos associados a esta turma.'
+                });
+            }
+        }
+
         dados[tipo].splice(indice, 1);
         guardarDados(dados);
 
