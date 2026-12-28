@@ -10,6 +10,12 @@ Aplicação web desenvolvida para apoiar o **Coordenador de Turno** no acompanha
 * **Controlo de acesso por perfil:** Redireccionamento e permissões diferenciadas para perfis de **Coordenador de Turno** e **Administrador/Direcção**.
 * **Interface responsiva:** Ecrãs iniciais de login, listagem de turmas e registo de ocorrências.
 
+
+## Funcionalidades Principais (Sprint 2)
+
+* **Base da Estrutura Escolar:** registo de turmas, alunos, cursos, salas e turnos.
+* **Gestão Escolar:** registo e consulta de alunos.
+
 ---
 
 ## Tecnologias Utilizadas
