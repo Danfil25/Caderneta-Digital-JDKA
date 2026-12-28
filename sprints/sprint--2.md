@@ -205,11 +205,9 @@ Tivemos uma reunião entre os elementos do Team para por meio de uma apresentaç
 
 ---
 
-## 9. Uso de inteligência artificial nesta Sprint
+## 9. Uso de Inteligência Artificial nesta Sprint
 
-| Ferramenta | Finalidade | Parte do trabalho | Verificação nas fontes oficiais |
-|---|---|---|---|
-| ChatGPT | |  |  |
-| Claude | |  |  |
-
+| Ferramenta | Finalidade | Aplicação no projecto | Forma de utilização | Verificação/validação |
+|---|---|---|---|---|
+| ChatGPT | Apoio técnico ao desenvolvimento e resolução de problemas. | Desenvolvimento do módulo de gestão da estrutura escolar. | Utilizado para obter explicações, sugestões de código, apoio na implementação de funcionalidades de registo, consulta e edição de turnos, cursos, classes e turmas, bem como orientação na resolução de problemas com Git, Vue.js e Node.js. | As sugestões foram analisadas e aplicadas manualmente. O funcionamento foi verificado através da execução local do backend e frontend e da realização de testes manuais. |
 
