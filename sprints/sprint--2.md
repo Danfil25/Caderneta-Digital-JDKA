@@ -98,7 +98,6 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 **Objectivo do dia:** Começo do Desenvolvimento da Estrutura Escolar - gestão de turnos, turmas, classes e cursos.
 
 - **Anselmo Ngola:** Em modo espera
-
 - **Daniel Filipe:**  Em modo espera
 
 - **Jurelmo Botelho:** Em modo espera
@@ -114,7 +113,8 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 **Objectivo do dia:** Começo do Desenvolvimento da Gestão de Alunos - registo e consulta.
 
 
-- **Anselmo Ngola:** 
+- **Anselmo Ngola:** Tive como responsabilidade neste módulo a implementação do registo e consulta de alunos. Para tal, uma vez que não era do meu domínio, busquei conhecimentos sobre armazenamento de dados em ficheiros. Desenvolvi o módulo de registo de alunos, implementando funcionalidades como numero de identificação, nome completo, curso, turma e ano letivo e, por fim, o módulo de consulta de alunos - fornecendo as informações pessoais de cada aluno registado na plataforma.
+
 
 - **Daniel Filipe:** Em modo espera
 
@@ -129,8 +129,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 **Objectivo do dia:** Fechar a Sprint e Fazer Review das Issues. 
 
 
-- **Anselmo Ngola:** Aguardando review do módulo que fiz
-
+- **Anselmo Ngola:** Aguardei a review do módulo que desenvolvi e, em função das criticas observadas, fiz os ajustes necessários.
 - **Daniel Filipe:** Em modo espera
 
 - **Jurelmo Botelho:** Baixei as actualizações das duas novas branches criadas, testei o código em cada uma das branches, abri um Pull Request para análise das diferenças - após a análise fiz um merge destas branches com a develop (nova branch principal antes da main). Comentei nas issues e dei sugestão de melhorias. Coloquei as issues como Done após verificar que funciona bem localmente.
