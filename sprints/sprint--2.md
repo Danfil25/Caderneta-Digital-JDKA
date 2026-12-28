@@ -1,4 +1,4 @@
-# Sprint-1
+# Sprint-2
 
 **Projecto:** Caderneta Digital do Coordenador de Turno; 
 
@@ -103,7 +103,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Jurelmo Botelho:** Em modo espera
 
-- **Keny Marques:** 
+- **Keny Marques:** Desenvolvi o módulo de gestão da estrutura escolar, implementando funcionalidades para gerir turnos, cursos, classes e turmas. Trabalhei no registo, consulta e edição dos elementos, bem como na apresentação dos dados registados na interface
 
 
 
@@ -120,7 +120,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Jurelmo Botelho:**  Em modo espera
 
-- **Keny Marques:** Aguardando o review do módulo que fiz.
+- **Keny Marques:** Aguardei a revisão do módulo de gestão da estrutura escolar, mantendo-me disponível para realizar eventuais correcções ou melhorias identificadas durante o processo de análise.
 
 ---
 
@@ -135,7 +135,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Jurelmo Botelho:** Baixei as actualizações das duas novas branches criadas, testei o código em cada uma das branches, abri um Pull Request para análise das diferenças - após a análise fiz um merge destas branches com a develop (nova branch principal antes da main). Comentei nas issues e dei sugestão de melhorias. Coloquei as issues como Done após verificar que funciona bem localmente.
 
-- **Keny Marques:** Aguardando reviw do módulo que fiz
+- **Keny Marques:** Actualizei a versão local do projecto através da branch develop, instalei e verifiquei as dependências e executei o backend e o frontend localmente. Realizei testes manuais para confirmar que a aplicação iniciava e funcionava correctamente.
 
 
 **PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177 e https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=353961875
