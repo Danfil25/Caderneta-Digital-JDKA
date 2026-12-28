@@ -99,7 +99,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Anselmo Ngola:** Em modo espera
 
-- **Daniel Filipe:**  Em modo espera
+- **Daniel Filipe:**  Em espera
 
 - **Jurelmo Botelho:** Em modo espera
 
@@ -116,7 +116,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Anselmo Ngola:** 
 
-- **Daniel Filipe:** Em modo espera
+- **Daniel Filipe:** Planejei a expansão do product backlog com novas issues além das relacionadas com o MVP
 
 - **Jurelmo Botelho:**  Em modo espera
 
@@ -131,7 +131,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Anselmo Ngola:** Aguardando review do módulo que fiz
 
-- **Daniel Filipe:** Em modo espera
+- **Daniel Filipe:** Adicionei novas issues ao product backlog
 
 - **Jurelmo Botelho:** Baixei as actualizações das duas novas branches criadas, testei o código em cada uma das branches, abri um Pull Request para análise das diferenças - após a análise fiz um merge destas branches com a develop (nova branch principal antes da main). Comentei nas issues e dei sugestão de melhorias. Coloquei as issues como Done após verificar que funciona bem localmente.
 
