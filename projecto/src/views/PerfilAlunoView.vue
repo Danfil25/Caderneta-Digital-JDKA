@@ -1,69 +1,48 @@
+<script setup>
+import { onMounted, ref } from 'vue'
+import { useRoute } from 'vue-router'
+import { pedir } from '../api'
+
+const route = useRoute()
+const aluno = ref(null)
+const erro = ref('')
+
+const formatarData = data => data.split('-').reverse().join('/')
+
+onMounted(async () => {
+  try {
+    aluno.value = await pedir('/alunos/' + encodeURIComponent(route.params.identificador))
+  } catch (e) {
+    erro.value = e.message
+  }
+})
+</script>
+
 <template>
 <div>
 <header>
-<h1>Kenny Marques · 20244114</h1>
-<RouterLink class="botao" to="/registar-aluno">Editar dados</RouterLink>
+<h1>{{ aluno ? aluno.nome : 'Perfil do aluno' }}</h1>
+<RouterLink class="botao" to="/alunos">Voltar à lista</RouterLink>
 </header>
+<p v-if="erro" role="alert">{{ erro }}</p>
+<p v-else-if="!aluno">A carregar…</p>
+<template v-else>
 <section class="cartao">
-<h2>Dados e encarregado</h2>
-<div class="rolar">
-<table>
-<thead>
-<tr>
-<th scope="col">Turma</th>
-<th scope="col">Encarregado</th>
-<th scope="col">Telefone</th>
-<th scope="col">Associação</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>CONT2</td>
-<td>Pai Marques</td>
-<td>9XX XXX XXX</td>
-<td>
-<RouterLink to="/encarregados">Alterar</RouterLink>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
+<h2>Dados do aluno</h2>
+<p><strong>Identificador:</strong> {{ aluno.identificador }}</p>
+<p><strong>Nome completo:</strong> {{ aluno.nome }}</p>
+<p><strong>Data de nascimento:</strong> {{ formatarData(aluno.dataNascimento) }}</p>
 </section>
 <section class="cartao">
-<h2>Histórico de ocorrências e medidas</h2>
-<div class="rolar">
-<table>
-<thead>
-<tr>
-<th scope="col">Data</th>
-<th scope="col">Ocorrência</th>
-<th scope="col">Medida</th>
-<th scope="col">Estado</th>
-<th scope="col">Detalhes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>16/12/2026</td>
-<td>Atraso repetido</td>
-<td>Advertência</td>
-<td>Cumprida</td>
-<td>
-<RouterLink to="/ocorrencias">Ver</RouterLink>
-</td>
-</tr>
-<tr>
-<td>03/11/2026</td>
-<td>Conflito no pátio</td>
-<td>Trabalho escolar</td>
-<td>Pendente</td>
-<td>
-<RouterLink to="/ocorrencias">Ver</RouterLink>
-</td>
-</tr>
-</tbody>
-</table>
-</div>
+<h2>Turma</h2>
+<template v-if="aluno.turma">
+<p><strong>Turma:</strong> {{ aluno.turma.designacao }}</p>
+<p><strong>Curso:</strong> {{ aluno.turma.curso }}</p>
+<p><strong>Classe:</strong> {{ aluno.turma.classe }}</p>
+<p><strong>Turno:</strong> {{ aluno.turma.turno }}</p>
+</template>
+<p v-else>Este aluno não tem turma associada.</p>
 </section>
+</template>
 </div>
 </template>
