@@ -1,21 +1,6 @@
 {
-  "turnos": [
-    {
-      "id": "1798391267262",
-      "designacao": "Manhã"
-    }
-  ],
-  "cursos": [
-    {
-      "id": "1798391305953",
-      "designacao": "Informática"
-    }
-  ],
-  "classes": [
-    {
-      "id": "1798391323513",
-      "designacao": "10º"
-    }
-  ],
+  "turnos": [],
+  "cursos": [],
+  "classes": [],
   "turmas": []
 }

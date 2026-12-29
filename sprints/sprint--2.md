@@ -85,11 +85,11 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Daniel Filipe:** Fui o Responsável por esta fase.  
 
-- **Anselmo Ngola:**  
+- **Anselmo Ngola:**  Participei da reunião do planeamento das decisões.
 
-- **Jurelmo Botelho:** 
+- **Jurelmo Botelho:** Participei do plano de decisões. 
 
-- **Keny Marques:** 
+- **Keny Marques:** Participei da reunião do planeamento da fase em questão.
 
 ---
 
@@ -101,11 +101,9 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 - **Daniel Filipe:**  Em espera
 
-- **Jurelmo Botelho:** Em modo espera
+- **Jurelmo Botelho:** Em espera
 
-- **Keny Marques:** 
-
-
+- **Keny Marques:** Nesta fase tive como tarefa  o desenvolvimento da restrutura escolar do projecto, envolvendo gestão de turmas, turnos, salas e cursos. Para tal, uma vez mapeadas os elementos a seguir e o plano técnico, baixei a actualização do trabalho feito pelos meus colegas e comecei a desenvolver cada parte do código cdo novo módulo com muita atenção e testando de forma iterativa. 
 
 ---
 
@@ -114,13 +112,13 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 **Objectivo do dia:** Começo do Desenvolvimento da Gestão de Alunos - registo e consulta.
 
 
-- **Anselmo Ngola:** 
+- **Anselmo Ngola:** Tive como responsabilidade neste módulo a implementação do registo e consulta de alunos. Para tal, uma vez que não era do meu domínio, busquei conhecimentos sobre armazenamento de dados em ficheiros. Desenvolvi o módulo de registo de alunos, implementando funcionalidades como numero de identificação, nome completo, curso, turma e ano letivo e, por fim, o módulo de consulta de alunos - fornecendo as informações pessoais de cada aluno registado na plataforma
 
 - **Daniel Filipe:** Planejei a expansão do product backlog com novas issues além das relacionadas com o MVP
 
-- **Jurelmo Botelho:**  Em modo espera
+- **Jurelmo Botelho:**  Em espera
 
-- **Keny Marques:** Aguardando o review do módulo que fiz.
+- **Keny Marques:** Aguardando a review do módulo que fiz.
 
 ---
 
@@ -128,21 +126,19 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 **Objectivo do dia:** Fechar a Sprint e Fazer Review das Issues. 
 
-
-- **Anselmo Ngola:** Aguardando review do módulo que fiz
+- **Anselmo Ngola:** Aguardei a review do módulo que desenvolvi e, em função das criticas observadas, fiz os ajustes necessários.
 
 - **Daniel Filipe:** Adicionei novas issues ao product backlog
 
-- **Jurelmo Botelho:** Baixei as actualizações das duas novas branches criadas, testei o código em cada uma das branches, abri um Pull Request para análise das diferenças - após a análise fiz um merge destas branches com a develop (nova branch principal antes da main). Comentei nas issues e dei sugestão de melhorias. Coloquei as issues como Done após verificar que funciona bem localmente.
+- **Jurelmo Botelho:** Baixei as actualizações das duas novas branches criadas, testei o código em cada uma das branches, abri um Pull Request para análise das diferenças - após a análise fiz um merge das duas branches (com os novos trabalhos) com a develop (nossa branch principal antes da main). Comentei nas issues e dei sugestões de melhorias. Coloquei as issues como Done após verificar que funcionava bem localmente.
 
-- **Keny Marques:** Aguardando reviw do módulo que fiz
+- **Keny Marques:** Actualizei a versão local do projecto através da branch develop, instalei e verifiquei as dependências e executei o backend e o frontend localmente. Realizei testes manuais para confirmar que a aplicação iniciava e funcionava correctamente.
 
 
 **PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177 e https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=353961875
-**Issues movidas no quadro:** #PB02 → Em revisão; #PB03 → Em revisão; PB04 → Em revisão;
+**Issues movidas no quadro:** #PB02 → Feito; #PB03 → Feito; PB04 → Feito;
 
 ---
-
 
 
 ## 5. Revisão da Sprint
