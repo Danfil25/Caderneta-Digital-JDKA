@@ -69,7 +69,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 | 2 | Redigir `sprint-2` | Docs | Jurelmo Botelho | 1 | Feito |
 | 3 | Review das Issues, Pull Requests e Merges | Dev | Jurelmo Botelho | 2 | Feito |
 | 4 | Registo e Consulta de Alunos | Dev | Anselmo Ngola  | 3 | Feito |
-| 5 | Ajuste do README | Docs | Jurelmo Botelho | 1 | A fazer |
+| 5 | Ajuste do README | Docs | Jurelmo Botelho | 1 | Feito |
 
 **Total de pontos estimados:** 10 pontos 
 **Capacidade da Sprint:** 28 horas (8 + 8 + 6 + 6)
@@ -201,11 +201,10 @@ Tivemos uma reunião entre os elementos do Team para por meio de uma apresentaç
 
 ---
 
-## 9. Uso de inteligência artificial nesta Sprint
+## 9. Uso de Inteligência Artificial nesta Sprint
 
-| Ferramenta | Finalidade | Parte do trabalho | Verificação nas fontes oficiais |
-|---|---|---|---|
-| ChatGPT | |  |  |
-| Claude | |  |  |
+| Ferramenta | Finalidade | Aplicação no projecto | Forma de utilização | Verificação/validação |
+|---|---|---|---|---|
+| ChatGPT | Apoio técnico ao desenvolvimento e resolução de problemas. | Desenvolvimento do módulo de gestão da estrutura escolar. | Utilizado para obter explicações, sugestões de código, apoio na implementação de funcionalidades de registo, consulta e edição de turnos, cursos, classes e turmas, bem como orientação na resolução de problemas com Git, Vue.js e Node.js. | As sugestões foram analisadas e aplicadas manualmente. O funcionamento foi verificado através da execução local do backend e frontend e da realização de testes manuais. |
 
 
