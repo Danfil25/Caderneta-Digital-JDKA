@@ -4,7 +4,7 @@ import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 
 const menus = {
-  Coordenador: [['painel','Painel'],['estrutura','Estrutura escolar'],['alunos','Alunos'],['ocorrencias','Ocorrências'],['medidas','Medidas'],['comunicacao','Comunicação']],
+  Coordenador: [['painel','Painel'],['estrutura','Estrutura escolar'],['alunos','Alunos'],['encarregados','Encarregados'],['ocorrencias','Ocorrências'],['medidas','Medidas'],['comunicacao','Comunicação']],
   Director: [['relatorios','Relatórios']],
   Administrador: [['utilizadores','Utilizadores']],
 }
