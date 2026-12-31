@@ -1,12 +1,42 @@
+<script setup>
+import { computed, onMounted, ref } from 'vue'
+import { pedir } from '../api'
+
+const ocorrencias = ref([])
+const erro = ref('')
+const carregando = ref(true)
+const filtro = ref('')
+
+const formatarData = data => data.split('-').reverse().join('/')
+
+const filtradas = computed(() => {
+  const t = filtro.value.trim().toLowerCase()
+  return ocorrencias.value.filter(o =>
+    [formatarData(o.data), o.local, ...o.alunos.map(a => a.turma)]
+      .some(valor => valor.toLowerCase().includes(t)))
+})
+
+onMounted(async () => {
+  try {
+    ocorrencias.value = await pedir('/ocorrencias')
+  } catch (e) {
+    erro.value = e.message
+  } finally {
+    carregando.value = false
+  }
+})
+</script>
+
 <template>
 <div>
 <header>
 <h1>Ocorrências</h1>
 <RouterLink class="botao" to="/nova-ocorrencia">Nova ocorrência</RouterLink>
 </header>
+<p v-if="erro" class="erro" role="alert">{{ erro }}</p>
 <div class="campo">
 <label for="f">Filtrar por data, turma ou local</label>
-<input id="f" type="search" placeholder="Todas as ocorrências">
+<input id="f" v-model="filtro" type="search" placeholder="Todas as ocorrências">
 </div>
 <section class="cartao">
 <h2>Ocorrências registadas</h2>
@@ -22,23 +52,15 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>18/12/2026</td>
-<td>Pátio</td>
-<td>Conflito entre alunos</td>
-<td>3</td>
-<td>
-<RouterLink to="/nova-ocorrencia">Ver</RouterLink>
-</td>
+<tr v-for="o in filtradas" :key="o.id">
+<td>{{ formatarData(o.data) }}</td>
+<td>{{ o.local }}</td>
+<td>{{ o.descricao.length > 60 ? o.descricao.slice(0, 60) + '…' : o.descricao }}</td>
+<td>{{ o.alunos.length }}</td>
+<td><RouterLink :to="'/ocorrencias/' + o.id">Ver</RouterLink></td>
 </tr>
-<tr>
-<td>16/12/2026</td>
-<td>Sala 12</td>
-<td>Atraso repetido</td>
-<td>1</td>
-<td>
-<RouterLink to="/nova-ocorrencia">Ver</RouterLink>
-</td>
+<tr v-if="!filtradas.length">
+<td colspan="5">{{ carregando ? 'A carregar…' : 'Nenhuma ocorrência encontrada.' }}</td>
 </tr>
 </tbody>
 </table>

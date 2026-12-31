@@ -10,6 +10,7 @@ const routes = [
   { path: '/medidas', component: () => import('./views/MedidasView.vue'), meta: { titulo: 'Medidas disciplinares', perfil: 'Coordenador' } },
   { path: '/nova-ocorrencia', component: () => import('./views/NovaOcorrenciaView.vue'), meta: { titulo: 'Nova ocorrência', perfil: 'Coordenador' } },
   { path: '/ocorrencias', component: () => import('./views/OcorrenciasView.vue'), meta: { titulo: 'Ocorrências', perfil: 'Coordenador' } },
+  { path: '/ocorrencias/:id', component: () => import('./views/OcorrenciaView.vue'), meta: { titulo: 'Detalhes da ocorrência', perfil: 'Coordenador' } },
   { path: '/painel', component: () => import('./views/PainelView.vue'), meta: { titulo: 'Painel', perfil: 'Coordenador' } },
   { path: '/perfil-aluno', redirect: '/alunos' },
   { path: '/perfil-aluno/:identificador', component: () => import('./views/PerfilAlunoView.vue'), meta: { titulo: 'Perfil do aluno', perfil: 'Coordenador' } },
