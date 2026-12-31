@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "id": "1798738562297",
+    "data": "2026-12-25",
+    "local": "Refeitório",
+    "descricao": "Agrediu o chefe da cozinha",
+    "alunoIds": [
+      "20211123"
+    ]
+  },
+  {
+    "id": "1798738801953",
+    "data": "2026-12-31",
+    "local": "Sala B15",
+    "descricao": "Assassinato",
+    "alunoIds": [
+      "20211123",
+      "20221123"
+    ]
+  }
+]

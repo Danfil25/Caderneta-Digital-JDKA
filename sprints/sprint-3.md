@@ -87,7 +87,7 @@ Presentes:
 
 - **Anselmo Ngola:** 
 
-- **Daniel Filipe:**  
+- **Daniel Filipe:** Adicionei novas issues ao product Backlog  
 
 - **Jurelmo Botelho:** 
 
@@ -116,7 +116,7 @@ Presentes:
 
 - **Anselmo Ngola:** 
 
-- **Daniel Filipe:**
+- **Daniel Filipe:** Revi as funcionalidades implementadas pelo Anselmo.
 
 - **Jurelmo Botelho:** Após duas sprints seguindas sendo o reviewer, nesta Sprint ajudei e orientei outro elemento do grupo a poder fazer o review das issues da forma correcta e a trabalhar com as ferramentas do git & github.
 

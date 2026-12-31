@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "identificador": "20201123",
+    "nome": "Dan MC Fil",
+    "dataNascimento": "2026-12-01",
+    "turmaId": "1798736605927",
+    "sexo": "Masculino",
+    "bi": "000000000LA000",
+    "telefone": "999999999",
+    "email": "qualquer@gmail.com",
+    "encarregadoId": "1798737067321"
+  },
+  {
+    "identificador": "20211123",
+    "nome": "Danfil2",
+    "dataNascimento": "2026-12-31",
+    "turmaId": "1798736628457",
+    "sexo": "Masculino",
+    "bi": "000001000LA000",
+    "telefone": "999999999",
+    "email": "qualquer@gmail.com",
+    "encarregadoId": "1798737067321"
+  },
+  {
+    "identificador": "20221123",
+    "nome": "Danfil3",
+    "dataNascimento": "2026-12-31",
+    "turmaId": "1798736605927",
+    "sexo": "Masculino",
+    "bi": "010000000LA000",
+    "telefone": "999999999",
+    "email": "qualquer4@gmail.com",
+    "encarregadoId": "1798738426023"
+  }
+]

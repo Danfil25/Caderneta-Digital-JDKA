@@ -1,6 +1,40 @@
 {
-  "turnos": [],
-  "cursos": [],
-  "classes": [],
-  "turmas": []
+  "turnos": [
+    {
+      "id": "1798736542760",
+      "designacao": "Manhã"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1798736556988",
+      "designacao": "Informática"
+    },
+    {
+      "id": "1798736590335",
+      "designacao": "Gestão"
+    }
+  ],
+  "classes": [
+    {
+      "id": "1798736567203",
+      "designacao": "10ª"
+    }
+  ],
+  "turmas": [
+    {
+      "id": "1798736605927",
+      "designacao": "M1",
+      "cursoId": "1798736556988",
+      "classeId": "1798736567203",
+      "turnoId": "1798736542760"
+    },
+    {
+      "id": "1798736628457",
+      "designacao": "M2",
+      "cursoId": "1798736556988",
+      "classeId": "1798736567203",
+      "turnoId": "1798736542760"
+    }
+  ]
 }
