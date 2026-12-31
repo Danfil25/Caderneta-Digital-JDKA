@@ -1,0 +1,29 @@
+{
+  "utilizadores": [
+    {
+      "id": 1798036501970,
+      "nome": "Utilizador Teste",
+      "username": "teste01",
+      "password": "$2b$10$dRs772DWLbkHIguitDW3o.4H9PbHK9/nunhuBLcL1ltfh7qaly/ge",
+      "perfil": "Coordenador",
+      "ativo": true
+    },
+    {
+      "id": 1798039079608,
+      "nome": "Director Teste",
+      "username": "director01",
+      "password": "$2b$10$cao5xA2xYBRLv03poajHH.YJk1g3IR/XSLkOTG2McwkTX/qBTmDMi",
+      "perfil": "Director",
+      "ativo": true
+    },
+    {
+      "id": 1798039291593,
+      "nome": "Administrador Teste",
+      "username": "admin01",
+      "password": "$2b$10$b.vMxc0V9JvqjrBMon3JkeqKW.S0.K7W53ecBzFD3gETqWQdKTkyS",
+      "perfil": "Administrador",
+      "ativo": true
+    }
+    
+  ]
+}
