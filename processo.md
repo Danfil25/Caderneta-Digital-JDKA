@@ -85,3 +85,182 @@ No Scrum, cada artefacto possui um compromisso associado que ajuda a garantir tr
 Os compromissos garantem que os artefactos não sejam apenas listas ou registos de tarefas, mas instrumentos que orientam o trabalho e permitem avaliar o progresso e a qualidade do produto.
 
 Quando um item não cumpre a Definição de Pronto no final da Sprint, não pode ser considerado parte do incremento concluído nem apresentado como trabalho concluído na Sprint Review. O item regressa ao Product Backlog para ser considerado numa Sprint futura, de acordo com a sua prioridade.
+
+## 5. Regras do Quadro
+
+### 5.1 Aplicação das 3 Práticas do Kanban no GitHub Projects
+
+Com base no *The Kanban Guide* (Vacanti & Coleman, 2020), o grupo implementa as três práticas fundamentais do Kanban no quadro do GitHub Projects da seguinte forma:
+
+#### Definir e Visualizar o Fluxo de Trabalho
+
+- **Itens de trabalho:** Cada cartão no quadro representa uma Issue do GitHub (como autenticação, cadastro de alunos ou registo de ocorrências, ou uma tarefa técnica de configuração/documentação).
+
+- **Ponto de início e de fim:** O compromisso de trabalho começa quando uma Issue é puxada para a coluna "In Progress" e termina quando o seu código é aprovado na revisão e integrado na branch `main`, movendo o cartão para "Done".
+
+- **Políticas explícitas e SLE:** Considerando que cada sprint tem a duração de 4 dias, definimos uma Expectativa de Nível de Serviço (SLE) de, no máximo, 2 dias úteis para que uma Issue passe de "In Progress" até "Done". Esta expectativa permite acompanhar o fluxo de trabalho e identificar antecipadamente possíveis atrasos, garantindo que as tarefas selecionadas possam ser concluídas dentro da sprint.
+
+#### Gerir Activamente os Itens no Fluxo
+
+- **Controlo de WIP:** Configurámos limites visuais nas colunas activas do GitHub Projects. Se o limite for atingido (ficando destacado no quadro), nenhum membro inicia uma nova Issue; a equipa colabora para concluir ou rever as tarefas abertas.
+
+- **Combate ao envelhecimento e bloqueios:** Considerando a duração de 4 dias de cada sprint, qualquer Issue parada há mais de 1 dia útil na mesma coluna ou qualquer Pull Request à espera de revisão há mais de 4 horas úteis é sinalizada nos comentários da Issue e priorizada pelo grupo, de modo a evitar a acumulação de tarefas pendentes e possíveis atrasos no encerramento da sprint.
+
+#### Melhorar o Fluxo
+
+- No encerramento de cada sprint de 4 dias (durante a Revisão e Retrospectiva), o grupo analisa os dados do quadro, nomeadamente quantas Issues entraram no fluxo, quantas ficaram pendentes ou bloqueadas durante a revisão e o tempo médio de conclusão. Caso se verifique uma acumulação de Pull Requests antes do encerramento da sprint, o grupo poderá ajustar o tamanho das Issues, a distribuição das tarefas ou as regras de revisão para a sprint seguinte.
+
+### 5.2 Descrição das Colunas do Fluxo
+
+O quadro do GitHub Projects está estruturado em 5 colunas:
+
+| Coluna | Significado e Critério de Permanência | Política de Saída |
+|---|---|---|
+| **Backlog** | Contém todas as Issues identificadas (Produto Mínimo e funcionalidades futuras). | A Issue tem critérios de aceitação claros e foi atribuída à sprint correspondente no campo Iteration. |
+| **To Do** | Contém as Issues seleccionadas no planeamento da sprint de 4 dias que aguardam início. | Um membro do grupo assume a tarefa, cria o respectivo ramo (*branch*) no Git e inicia o trabalho, movendo o cartão para "In Progress". |
+| **In Progress** | Indica que um membro está activamente a escrever código, criar testes ou redigir documentação para aquela Issue. | O código ou trabalho está concluído localmente, testado, enviado para o repositório e foi aberto um Pull Request. |
+| **In Review** | O Pull Request está aberto no GitHub, a aguardar que outro membro da equipa faça a revisão de código, valide a funcionalidade e verifique a acessibilidade/responsividade. | Pelo menos um colega diferente do autor aprovou o Pull Request (*Approve*) e o merge para a `main` foi efectuado sem conflitos. |
+| **Done** | O trabalho está integrado na branch `main`, cumpre a Definição de Pronto (DoD) e já não exige esforço adicional. | Ponto final do fluxo: item concluído e entregue. |
+
+### 5.3 Justificação do Limite de Trabalho em Curso (WIP Limit)
+
+Para um grupo constituído por 4 elementos, a trabalhar num regime de sprints com duração de 4 dias, definimos os seguintes limites de WIP no GitHub Projects:
+
+- Coluna **In Progress:** limite máximo de 3 itens simultâneos.
+- Coluna **In Review:** limite máximo de 2 itens simultâneos.
+
+**Porquê o limite de 3 na coluna «In Progress» para 4 membros?**
+
+- **Evitar o gargalo na revisão de código:** O enunciado exige que todo o Pull Request seja revisto por outro membro antes do merge. Se os 4 elementos estiverem simultaneamente em "In Progress", a desenvolver 4 Issues diferentes, poderá não existir disponibilidade suficiente para rever o código dos colegas, criando uma fila de espera na coluna "In Review". Com o limite de 3, procura-se manter pelo menos um membro disponível para fazer revisões de código, ajudar a desbloquear um colega ou testar a integração.
+
+- **Garantir foco e conclusão dentro da sprint:** Embora cada sprint tenha agora 4 dias, iniciar demasiadas tarefas simultaneamente aumenta a troca de contexto e o risco de acumular várias tarefas incompletas perto do encerramento da sprint. Limitar o trabalho em curso a 3 Issues permite que a equipa mantenha o foco, priorize a conclusão das tarefas iniciadas e reduza o tempo de espera.
+
+- **Alinhamento com o Produto Mínimo:** Como o projecto tem 5 módulos obrigatórios, um WIP de 3 permite desenvolver módulos paralelos e independentes, sem gerar conflitos constantes nos ficheiros do Git. Ao mesmo tempo, mantém alguma capacidade disponível para revisão, testes e integração.
+
+O limite de 2 itens em "In Review" complementa esta política, evitando a acumulação de Pull Requests pendentes e incentivando os membros a colaborar na revisão e conclusão das tarefas antes de iniciarem novas Issues.
+
+
+## 6. Desafio a Vigiar
+
+### Sobre o estudo
+
+A revisão seguiu as directrizes de Kitchenham para revisões sistemáticas, sobre estudos publicados entre 2000 e 2011. Procurou perceber o que a literatura científica reporta sobre os benefícios e os desafios do Kanban no desenvolvimento de software.
+
+### Dois benefícios reportados
+
+- **Menor tempo de entrega (lead time):** O estudo refere a melhoria do tempo de entrega do software entre os principais benefícios. Para a Caderneta, isto significa que as issues percorrem o quadro mais depressa e a equipa mostra versões ao coordenador mais cedo.
+
+- **Melhor comunicação e coordenação:** O estudo reporta também melhorias na comunicação e na coordenação, bem como mais consistência nas entregas. Um quadro visível a todos mostra quem faz o quê e onde há dificuldades.
+
+### Dois desafios apontados
+
+- Falta de conhecimento e de formação especializada;
+- Questões organizacionais. O estudo menciona vários problemas deste tipo. Os autores concluem também que o Kanban é reportado sobretudo a um nível abstracto nos estudos primários, o que dificulta saber como o aplicar bem.
+
+### Desafios que esperamos enfrentar
+
+**Falta de conhecimento e formação especializada.**
+
+Nenhum de nós usou o Kanban alguma vez. O risco é o quadro virar uma simples lista de tarefas: sem limite de trabalho em curso, sem medir o fluxo e com muitas tarefas abertas ao mesmo tempo.
+
+### O que vamos fazer para ultrapassar a situação?
+
+- **Ler o guia antes de começar:** Cada membro lê o *Kanban Guide* e o *Kanban Guide for Scrum Teams*, e o grupo resume as três práticas numa reunião curta.
+- **Definir regras explícitas:** O documento original apresenta esta medida de forma incompleta: «o limite de tarefas na coluna "Em andamento" precisam em».
+- **Verificar o quadro todos os dias.**
+- **Revisão:** Em cada sprint, as medidas de fluxo (saída, idade do item mais antigo, tempo de ciclo) mostram se estamos a aplicar bem o Kanban. Se não, a secção «Desafio a vigiar» é actualizada.
+
+**Fonte:** Ahmad, M. O.; Markkula, J.; Oivo, M. *Kanban in software development: A systematic literature review*. SEAA, 2013.
+
+
+## 7. Como Combinamos o Scrum e o Kanban
+
+
+### 7.1 Tabela Comparativa: Scrum vs. Kanban
+
+| Critério | Scrum |Kanban |
+|---|---|---|
+| Ritmo das entregas | Ciclos fixos e regulares (Sprints): O trabalho é planeado e entregue em intervalos de tempo pré-definidos | Fluxo contínuo: Não existem iterações obrigatórias; os itens são puxados continuamente à medida que surge capacidade e entregues assim que ficam prontos|
+| Responsabilidades| Três responsabilidades obrigatórias: Product Owner, Scrum Master e Developers| Sem papéis obrigatórios: Não prescreve papéis nem altera os cargos existentes, toda a equipa partilha a responsabilidade de gerir e melhorar o fluxo |
+| Mudanças a meio do ciclo |Restritas para proteger o foco: Não se fazem mudanças que coloquem em perigo o Objectivo da Sprint; alterações no âmbito exigem negociação com o Product Owner | Abertas a qualquer momento: Novas prioridades podem entrar na fila imediatamente, desde que respeitem o limite de Trabalho em Curso (WIP) da coluna de entrada |
+| Medidas usadas| Foco na entrega do incremento e velocidade: Mede o progresso através da concretização do Objectivo da Sprint e da capacidade histórica concluída por sprint.| Métricas de fluxo obrigatórias: Trabalho em Curso (WIP), Idade do Item e Tempo de Ciclo|
+
+### 7.2 Como o Grupo Combina o Scrum e o Kanban
+
+O guia do Scrum deixa bem claro que esse método não é completo de forma intensional, para permitir que as equipas sejam um pouco mais livres, não obrigando de forma precisa como trabalhar, e geralmente é muito usado em projectos mais complexos, logo, podemos aproveitar a sua estrutura firme e usar a fluidez do kanbam para as actividades precisas e já definidas. A nossa equipa de 4 elementos combina ambos da seguinte maneira:
+
+#### O que vem do Scrum (A estrutura e a cadência):
+
+- Mantemos as **5 Sprints** definidas no plano de trabalho, com um objectivo da Sprint claro por ciclo. 
+
+- Mantemos as **responsabilidades definidas** entre os 4 membros. 
+
+- Realizamos os **cinco eventos formais** (Sprint, Planeamento, Reunião, Diária, Revisão e Retrospectiva) para garantir inspecção regular do producto e alinhamento diário da equipe. 
+
+#### O que vem do Kanbam (Visualização e o controlo de fluxo):
+
+- Aplicamos um sistema puxado (pull system) no quadro do GitHub Projects, dividido nas colunas do nosso fluxo (Lista do Produto, Por fazer, Em curso, Em revisão e Concluído). 
+
+- Impusemos limites de WIP para impedir que o grupo comece muitas funcionalidades do projecto ao mesmo tempo sem as terminar.
+
+- Aplicamos políticas explícitas de passagem entre colunas
+
+#### Como as Medidas de FLuxo Apoiam os Eventos do Scrum
+
+Em vez de olharmos para os números apenas no fim do projecto, usamos as quatro métricas do Kanban para tomar decisões reais dentro dos eventos do Scrum:
+
+- **No Planeamento da Sprint (Sprint Planning)** o número exacto de issues concluídas nas sprints anteriores — para decidir quantas histórias de utilizador conseguimos comprometer na sprint de 4 dia sem sobrecarregar o grupo 
+
+- **Na Reunião Diária (Daily Scrum):** inspeccionamos o quadro da direita para a esquerda observando o WIP actual e a Idade do Item. Se uma issue está na coluna Em curso ou Em revisão há mais de metade do dia (aproximando-se da nossa Expectativa de Nível de Serviço), a equipa suspende novas tarefas e junta-se para a desbloquear e fechar antes do fim da sprint.
+
+- **Na Revisão da Sprint (Sprint Review)** Usamos o Tempo de Ciclo para mostrar o real de entrega dos módulos do Produto Mínimo e prever com realismo o que será entregue nas sprints seguintes. 
+
+- **Na Revisão da Sprint (Sprint Review)** Usamos a Vazão e o Tempo de Ciclo (Cycle Time) para mostrar ao coordenador de turno o ritmo real de entrega dos módulos do Produto Mínimo e prever com realismo o que será entregue nas sprints seguintes. 
+
+- **Na Retrospectiva da Sprint (Sprint Retrospective)** Analisamos onde os itens acumularam tempo. Se os números mostrarem que os Pull Requests ficaram parados demasiado tempo Em revisão, ajustamos imediatamente as regras de revisão ou o limite de WIP na secção "Desafio a vigiar"
+
+### 7.3 Ferramentas Adicionais
+
+| Ferramenta | Finalidade do Projecto |Justificação |
+|---|---|---|
+| Figma | Criação dos protótipos de baixa e alta fidelidade da interface web e móvel (responsiva) da Caderneta Digital. | Permite que os 4 membros colaborem em tempo real no desenho dos ecrãs, validem o contraste de cores e a navegação antes de escrever código|
+| Whatsapp| Comunicação síncrona/assíncrona imediata do grupo e canal oficial para tirar dúvidas e enviar demonstrações ao coordenador de turno| Como as sprints duram apenas 1 dia, o grupo precisa de alertas instantâneos sempre que um Pull Request está pronto para revisão ou surge um bloqueio técnico |
+| Google Meet |Realização das reuniões rápidas de Planeamento, Revisão e Retrospectiva à distância e partilha de ideias| permite partilhar o ecrã do quadro Kanban e da aplicação a executar localmente para que todos os 4 membros vejam o projecto a funcionar em conjunto, garantindo o alinhamento nos dias em que o grupo não está presencialmente junto |
+| Envato |Obtenção de ícones vectoriais, ilustrações e recursos gráficos padronizados para a interface do projecto.|Garante consistência visual profissional nos botões, alertas de ocorrências e menus da aplicação, poupando tempo de criação gráfica aos Developers para que foquem o esforço da sprint na lógica e acessibilidade do sistema |
+
+
+## 8. Regras de Uso da IA
+
+**Ferramenta:** Claude (Anthropic)  
+**Data:** 16 de Dezembro de 2026
+
+**Pergunta:** Quais são os papéis do Scrum e os seus eventos?
+
+### Respostas obtidas
+
+O Scrum define três papéis: o Product Owner, que gere a lista do produto; o Scrum Master, que ajuda a equipa a aplicar o Scrum; e a equipa de programadores (Developers), que constrói o produto.
+
+Os eventos são quatro: o planeamento da sprint, a reunião diária (15 minutos, em que cada pessoa responde a três perguntas), a revisão da sprint e a retrospectiva.
+
+### Análise face ao Scrum Guide 2020
+
+| Nº | O que a resposta diz | O que diz o Scrum Guide 2020 | Secção |
+|---|---|---|---|
+| 1 | Papéis | O Guia fala em responsabilidades (*accountabilities*). | Scrum Team |
+| 2 | Equipa de Desenvolvimento | A «Development Team» deixou de existir. O Scrum Team tem um Product Owner, um Scrum Master e Developers, sem subequipas nem hierarquias. | Scrum Team |
+| 3 | Quatro eventos | São cinco: a Sprint é ela própria um evento e contém os outros quatro. | Scrum Events |
+| 4 | Reunião diária com três perguntas | As três perguntas já não são obrigatórias. Os Developers escolhem a estrutura, desde que ela se foque no progresso rumo ao Objectivo da Sprint. | Daily Scrum |
+| 5 | (Omissão) Não refere o Objectivo da Sprint | O Objectivo da Sprint é o compromisso do Sprint Backlog e orienta todos os eventos. | Scrum Artifacts |
+| 6 | (Omissão) Não refere as durações máximas | Para uma sprint de um mês: planeamento 8 h, reunião diária 15 min, revisão 4 h, retrospectiva 3 h. | Scrum Events |
+
+### Conclusão
+
+A resposta parece correcta, mas mistura terminologia de 2017 com a de 2020. Num relatório, isso levaria a descrever mal a equipa e os eventos. É por isso que cada afirmação da IA tem de ser confrontada com o Guia.
+
+### Para a secção Regras de uso da IA do processo.md
+
+1. A terminologia e os conceitos de Scrum e Kanban são sempre confirmados no Guia oficial, com a secção indicada.
+2. O código gerado pela IA só entra no `main` depois de revisto por outro membro através de um pedido de integração.
+3. Qualquer membro tem de conseguir explicar o código e o texto que a IA produziu.
+4. Cada uso relevante da IA é registado (ferramenta, finalidade e parte do trabalho) para a declaração final do relatório.
+
