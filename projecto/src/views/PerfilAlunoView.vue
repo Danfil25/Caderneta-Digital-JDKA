@@ -10,6 +10,7 @@ const erro = ref('')
 const formatarData = data => data.split('-').reverse().join('/')
 
 const encarregados = ref([])
+const ocorrencias = ref([])
 const encarregadoId = ref('')
 const mensagem = ref('')
 const erroAssociacao = ref('')
@@ -26,6 +27,7 @@ onMounted(async () => {
   try {
     await carregar()
     encarregados.value = await pedir('/encarregados')
+    ocorrencias.value = await pedir('/ocorrencias?aluno=' + encodeURIComponent(route.params.identificador))
   } catch (e) {
     erro.value = e.message
   }
@@ -103,6 +105,13 @@ async function associar() {
 </div>
 </form>
 <p><RouterLink to="/encarregados">Registar novo encarregado</RouterLink></p>
+</section>
+<section class="cartao">
+<h2>Ocorrências</h2>
+<p v-if="!ocorrencias.length">Este aluno não tem ocorrências registadas.</p>
+<p v-for="o in ocorrencias" :key="o.id">
+<RouterLink :to="'/ocorrencias/' + o.id">{{ formatarData(o.data) }} - {{ o.local }}</RouterLink>
+</p>
 </section>
 </template>
 </div>
