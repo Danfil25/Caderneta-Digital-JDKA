@@ -19,7 +19,7 @@
 | Campo | Valor |
 |---|---|
 | Sprint | Sprint 2 |
-| Duração simulada | Semanas 1 e 2 |
+| Duração simulada | Semanas 3 e 4 |
 | Duração real | 4 dias (24, 25, 26 e 27 de Dezembro de 2026) |
 | Objectivo da Sprint | Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e turmas, bem como gerenciar Alunos - registo e Pesquisa|
 | Definição de Pronto (DoD) | Código integrado na branch `develop`; aplicação executa localmente; testes manuais registados; revisão de código feita por pelo menos um colega; issue movida para "Done" no quadro Kanban; etiqueta Git `sprint-2` no último commit. |
@@ -72,14 +72,12 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 | 5 | Ajuste do README | Docs | Jurelmo Botelho | 1 | Feito |
 
 **Total de pontos estimados:** 10 pontos 
-**Capacidade da Sprint:** 28 horas (8 + 8 + 6 + 6)
-
 ---
 
 ## 4. Registos diários (Daily Scrum)
 
 
-### Dia 1 — 24 de Dezembro de 2026 (Semana simulada 1)
+### Dia 1 — 24 de Dezembro de 2026 (Semana simulada 3)
 
 **Objectivo do dia:** Decisões relacionadas aos próximos módulos: o que fazer, como fazer, o que é importante nessa fase.
 
@@ -93,7 +91,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 ---
 
-### Dia 2 — 26 de Dezembro de 2026 (Semana simulada 1)
+### Dia 2 — 26 de Dezembro de 2026 (Semana simulada 3)
 
 **Objectivo do dia:** Começo do Desenvolvimento da Estrutura Escolar - gestão de turnos, turmas, classes e cursos.
 
@@ -107,7 +105,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 ---
 
-### Dia 3 — 27 de Dezembro de 2026 (Semana simulada 2)
+### Dia 3 — 27 de Dezembro de 2026 (Semana simulada 4)
 
 **Objectivo do dia:** Começo do Desenvolvimento da Gestão de Alunos - registo e consulta.
 
@@ -122,7 +120,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 
 ---
 
-### Dia 4 — 28 de Dezembro de 2026 (Semana simulada 2)
+### Dia 4 — 28 de Dezembro de 2026 (Semana simulada 4)
 
 **Objectivo do dia:** Fechar a Sprint e Fazer Review das Issues. 
 
@@ -135,7 +133,7 @@ Construir o módulo de Estrutura escolar - gerenciar turno, cursos, classes e tu
 - **Keny Marques:** Actualizei a versão local do projecto através da branch develop, instalei e verifiquei as dependências e executei o backend e o frontend localmente. Realizei testes manuais para confirmar que a aplicação iniciava e funcionava correctamente.
 
 
-**PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177 e https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=353961875
+**PRs abertos/revistos hoje:** https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352542177&issue=Danfil25%7CCaderneta-Digital-JDKA%7C3; https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352558014&issue=Danfil25%7CCaderneta-Digital-JDKA%7C4; https://github.com/users/Danfil25/projects/1/views/1?pane=issue&itemId=352558091&issue=Danfil25%7CCaderneta-Digital-JDKA%7C5
 **Issues movidas no quadro:** #PB02 → Feito; #PB03 → Feito; PB04 → Feito;
 
 ---
