@@ -85,7 +85,11 @@ Presentes:
 
 **Objectivo do dia:** Começo do Desenvolvimento da Ocorrência Escolar 
 
-- **Anselmo Ngola:** 
+- **Anselmo Ngola:** Desenvolvi o módulo de Registo de Ocorrências Escolares (PB05 e PB06):
+  - registo de ocorrências com data, local e descrição dos acontecimentos;
+  - associação de vários alunos, incluindo de turmas diferentes, a uma ocorrência;
+  - consulta das ocorrências registadas, com os alunos envolvidos;
+  - consulta das ocorrências associadas a cada aluno.
 
 - **Daniel Filipe:** Adicionei novas issues ao product Backlog  
 
@@ -100,7 +104,10 @@ Presentes:
 **Objectivo do dia:** Começo do Desenvolvimento do Registo de Encarregados.
 
 
-- **Anselmo Ngola:**
+- **Anselmo Ngola:** Desenvolvi o Registo de Encarregados de Educação e a associação aos alunos (PB11 e PB12):
+  - registo dos dados pessoais e contactos, com validação dos campos obrigatórios;
+  - consulta dos encarregados registados;
+  - associação de um encarregado a um aluno, com consulta e actualização dessa associação
 
 - **Daniel Filipe:** 
 
@@ -190,5 +197,13 @@ ATT: Ainda sem uma reunião oficial
 
 ## 9. Uso de Inteligência Artificial nesta Sprint
 
+**Anselmo Ngola**
 
+| Ferramenta | Onde foi usada | Como foi usada | Como foi verificado |
+|---|---|---|---|
+| [Claude] | Associação de Encarregados a Alunos (PB12) | O encarregado associado não aparecia no perfil do aluno. A IA ajudou a identificar a causa, [Comparação entre um ID em texto e um ID numérico], e sugeriu [Converter ambos para o mesmo tipo]. | Associei um encarregado a um aluno e confirmei que aparecia no perfil, mesmo depois de recarregar a página. |
+| [Claude] | Encarregados de Educação (PB11, PB12) | Apoio na validação dos campos |  testes com campos vazios e associação a alunos|
+
+
+A IA foi usada como apoio. O código e o texto sugeridos foram revistos e adaptados por mim ao projecto antes de serem integrados.
 
